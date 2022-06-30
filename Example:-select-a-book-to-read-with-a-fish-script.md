@@ -11,3 +11,5 @@ function epub --description "Open a EPUB with brv"
 		--bind "enter:execute(brv $base/{})+accept" > /dev/null
 end
 ```
+
+Save as `~/.config/fish/functions/epub.fish` to make it persist in fish.
