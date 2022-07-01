@@ -1,7 +1,7 @@
 It uses `fd` and `fzf`.
 
 ```fish
-function epub --description "Open a EPUB with brv"
+function epub --description "Open an EPUB with brv"
 	set -l base ~/OneDrive/Calibre
 	fd	-t f -e epub                \
 		--base-directory $base      \
